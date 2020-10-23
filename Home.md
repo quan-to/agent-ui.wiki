@@ -1,4 +1,4 @@
-Welcome to the AgentUI wiki!
+Welcome to the AgentUI wiki! The images here might be in portuguese and the text of the buttons or actions might change a bit depending on the language of your operating system.
 
 
 # Windows
