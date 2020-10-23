@@ -4,7 +4,7 @@ Welcome to the AgentUI wiki!
 
 # MacOSX
 
-1. Download the MacOSX build from releases:
+1. Download the MacOSX build from releases: [https://github.com/quan-to/agent-ui/releases](https://github.com/quan-to/agent-ui/releases)
 
 2. Double click in the zip file to extract `AgentUI.app`
 
