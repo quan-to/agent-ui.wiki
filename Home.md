@@ -1,6 +1,34 @@
 Welcome to the AgentUI wiki!
 
 
+# Windows
+
+1. Download the Windows build from releases: [https://github.com/quan-to/agent-ui/releases](https://github.com/quan-to/agent-ui/releases)
+
+2. Open the folder where you downloaded the file and right click into `AgentUI-v1.0.0-windows64`. Hit `Extract all`
+
+![Extract All](https://user-images.githubusercontent.com/578310/97052132-d59ae100-1556-11eb-8b5b-843d036147e6.png)
+
+3. In the extract dialog, just hit `Extract`. Windows should open now the folder where an AgentUI.exe should appear.
+
+![Extract](https://user-images.githubusercontent.com/578310/97052242-024ef880-1557-11eb-87dd-adce412add67.png)
+
+4. Double click AgentUI
+![AgentUI](https://user-images.githubusercontent.com/578310/97052294-1a267c80-1557-11eb-8ef6-f2250da123f9.png)
+
+5. A SmartScreen will appear. Hit `More Information` text and click `Execute`
+
+![SmartScreen](https://user-images.githubusercontent.com/578310/97052356-39250e80-1557-11eb-9f58-41a40530ceeb.png)
+
+![Execute Button](https://user-images.githubusercontent.com/578310/97052406-54901980-1557-11eb-998e-e8ca99db8d4f.png)
+
+6. After a while the AgentUI screen will open
+
+![AgentUI](https://user-images.githubusercontent.com/578310/97052472-738eab80-1557-11eb-9b85-56a26b402a80.png)
+
+## Observations
+
+If you have a previous version and some error happens when opening a new version, try to clear astilectron build. To do so, exclude the folder `AgentUI` at `%AppData%\Roaming\`
 
 # MacOSX
 
