@@ -1,6 +1,12 @@
 Welcome to the AgentUI wiki! The images here might be in portuguese and the text of the buttons or actions might change a bit depending on the language of your operating system.
 
 
+# Installing instructions
+
+* [Windows](https://github.com/quan-to/agent-ui/wiki#windows)
+* [Linux](https://github.com/quan-to/agent-ui/wiki#linux)
+* [MacOSX](https://github.com/quan-to/agent-ui/wiki#macosx)
+
 # Windows
 
 1. Download the Windows build from releases: [https://github.com/quan-to/agent-ui/releases](https://github.com/quan-to/agent-ui/releases)
